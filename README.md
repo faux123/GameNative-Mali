@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This fork is retired and archived.** Upstream [GameNative](https://github.com/utkarshdalal/GameNative/releases) (`1.4.3` and newer) loads custom Mali drivers natively. For recommended PanVK emulator settings, see [canonspike.com/drivers/settings](https://canonspike.com/drivers/settings/).
+
 <div align="center">
 
 # GameNative
